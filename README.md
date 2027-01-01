@@ -8,9 +8,15 @@
 
 [在线体验](https://15316822422.github.io/wangyou-os/) · [下载最新版](https://github.com/15316822422/wangyou-os/releases/latest) · [插件文档](docs/PLUGIN-SPEC.md) · [高级插件文档](docs/ADVANCED-PLUGIN-SPEC.md)
 
+[![release](https://img.shields.io/github/v/release/15316822422/wangyou-os?label=release)](https://github.com/15316822422/wangyou-os/releases/latest) [![license](https://img.shields.io/github/license/15316822422/wangyou-os)](LICENSE) [![stars](https://img.shields.io/github/stars/15316822422/wangyou-os?style=social)](https://github.com/15316822422/wangyou-os/stargazers) [![pages](https://img.shields.io/badge/online-demo-6f8f42)](https://15316822422.github.io/wangyou-os/)
+
 </div>
 
 ![忘忧 OS 桌面](docs/screenshots/desktop.png)
+
+## 目录
+
+[这是什么](#这是什么) · [快速开始](#快速开始) · [能做什么](#能做什么) · [插件：两种模式](#插件两种模式) · [插件中心](#插件中心) · [移动端](#移动端) · [目录结构](#目录结构) · [版本](#版本) · [常见问题](#常见问题) · [参与和推广](#参与和推广) · [许可](#许可)
 
 ## 这是什么
 
@@ -46,13 +52,6 @@ python3 -m http.server 8000
 压缩包里已经带好 `plugins/`、`skins/` 和文档，解压后同样起个服务就能看到插件自动加载。
 
 只想看看效果，直接双击 `index.html` 也行——只是浏览器不允许 `file://` 读目录，同目录的插件不会自动加载，手动导入即可。
-
-## 下载 3.0
-
-| 文件 | 内容 | 下载 |
-|---|---|---|
-| `wangyou-os-v3.0.0.zip` | 完整包：主程序、插件、皮肤、文档 | [下载 ZIP](https://github.com/15316822422/wangyou-os/releases/download/v3.0.0/wangyou-os-v3.0.0.zip) |
-| `wangyou-os-v3.0.0.html` | 单文件版本，双击即用 | [下载 HTML](https://github.com/15316822422/wangyou-os/releases/download/v3.0.0/wangyou-os-v3.0.0.html) |
 
 ## 能做什么
 
@@ -122,12 +121,17 @@ python3 -m http.server 8000
 │   ├── PLUGIN-SPEC.md          # 普通插件编写文档
 │   ├── ADVANCED-PLUGIN-SPEC.md # 高级插件编写文档
 │   ├── UI-SKIN-SPEC.md         # 皮肤编写文档
-│   └── screenshots/
+│   ├── PROMOTION.md           # 推广手册与文案包
+│   ├── screenshots/
+│   │   └── og-cover.png       # 分享封面图（1200×630）
 ├── releases/
 │   ├── wangyou-os-v3.0.0.html  # 当前版本，可直接运行
 │   ├── legacy/                 # 2.x 及更早版本
 │   └── README.md               # 版本目录说明
 ├── CHANGELOG.md
+├── CONTRIBUTING.md             # 参与贡献指南
+├── robots.txt                  # 站点收录规则
+├── sitemap.xml                 # 站点地图
 └── README.md
 ```
 
@@ -137,7 +141,7 @@ python3 -m http.server 8000
 
 | 版本 | 主要变化 | 文件 |
 |---|---|---|
-| **v3.0.0** | 品牌更新为忘忧 OS；浅色抹茶视觉、七套壁纸与自定义壁纸、动画修复 | [`releases/`](releases/wangyou-os-v3.0.0.html) |
+| **v3.0.0** | 品牌更新为忘忧 OS；浅色抹茶视觉、七套壁纸与自定义壁纸、动画修复 | [单文件 HTML](https://github.com/15316822422/wangyou-os/releases/download/v3.0.0/wangyou-os-v3.0.0.html) · [完整 ZIP](https://github.com/15316822422/wangyou-os/releases/download/v3.0.0/wangyou-os-v3.0.0.zip) |
 | v2.2.0 | 插件改为沙箱隔离；新增高级模式（权限授权、源码指纹、心跳豁免） | [`releases/legacy/`](releases/legacy/mirage-os-v2.2.0.html) |
 | v2.1.0 | 插件系统首版：插件与系统同权，`Mirage.register()` 直接拿 `ctx` | [`releases/legacy/`](releases/legacy/mirage-os-v2.1.0.html) |
 | v1.0.0 | 初版：窗口管理、桌面图标、导入网页、皮肤 | [`releases/legacy/`](releases/legacy/mirage-os-v1.0.0.html) |
@@ -162,6 +166,14 @@ python3 -m http.server 8000
 
 **从 2.x 升级会丢数据吗？**
 不会。3.0 沿用同一套 `localStorage` 键名与 `Mirage` 插件 API，桌面设置、导入的应用与插件记录都会保留。
+
+## 参与和推广
+
+- 想提问题、改代码、分享插件或皮肤：看 [CONTRIBUTING.md](CONTRIBUTING.md)
+- 想帮它被更多人看到（渠道、可直接复制的文案、7 天节奏、指标）：看 [docs/PROMOTION.md](docs/PROMOTION.md)
+- 觉得有用，点个 Star 就是最直接的推广 ⭐
+
+项目当前处于**维护状态**：引擎稳定在 3.0.0，工作集中在文档整理、可发现性与示例生态，不引入构建依赖。
 
 ## 许可
 
