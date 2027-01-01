@@ -1,5 +1,16 @@
 # 更新记录
 
+## 维护记录 — 2027-01-01
+
+**文档与可发现性维护，无功能变更。**
+
+- README 增加徽章、目录、参与与推广入口，合并重复的下载表格。
+- 站点补 `description`、Open Graph / Twitter 分享卡片、`robots.txt`、`sitemap.xml` 与分享封面图。
+- 新增 [CONTRIBUTING.md](CONTRIBUTING.md) 与 [docs/PROMOTION.md](docs/PROMOTION.md)（推广手册与文案包）。
+- 扩充仓库 topics，明确「在线体验」入口。
+
+---
+
 ## 未发布
 
 **性能与健壮性改进。**
