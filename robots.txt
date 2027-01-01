@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://15316822422.github.io/wangyou-os/sitemap.xml
