@@ -7,6 +7,7 @@
 | [PLUGIN-SPEC.md](PLUGIN-SPEC.md) | 普通（沙箱）插件：清单、桥接协议、API、视图交互、崩溃恢复 | 想写一个能安全分享的插件 |
 | [ADVANCED-PLUGIN-SPEC.md](ADVANCED-PLUGIN-SPEC.md) | 高级（全权限）插件：权限系统、`ctx` 成员、内核钩子、心跳豁免 | 想深度改造系统 |
 | [UI-SKIN-SPEC.md](UI-SKIN-SPEC.md) | UI 引擎：载入方式、设计令牌、选择器契约、覆盖规则 | 想换掉整套界面外观 |
+| [PROMOTION.md](PROMOTION.md) | 推广手册：流量基线、渠道优先级、可直接复制的中英文文案、7 天节奏 | 想让更多人看到项目 |
 
 ## 快速入口
 
@@ -28,3 +29,5 @@
 ## 截图
 
 `docs/screenshots/` 保存 README 与文档使用的界面截图。截图应从当前 `index.html` 实际运行界面生成。
+
+`og-cover.png` 是 1200×630 的社交分享封面，用于 Open Graph / Twitter 卡片，也可上传到 GitHub 仓库的 Social preview。
