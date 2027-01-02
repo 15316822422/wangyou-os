@@ -31,3 +31,5 @@
 `docs/screenshots/` 保存 README 与文档使用的界面截图。截图应从当前 `index.html` 实际运行界面生成。
 
 `og-cover.png` 是 1200×630 的社交分享封面，用于 Open Graph / Twitter 卡片，也可上传到 GitHub 仓库的 Social preview。
+
+`demo.gif` 是从真实录屏抽帧合成的操作演示动图（含开源单文件 HTML 游戏导入与游玩），供 README 展示。完整宣传片在 [作品集门户](https://15316822422.github.io/)。
